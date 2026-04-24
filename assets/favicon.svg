@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#0F1E2B"/>
+  <text x="50" y="66" text-anchor="middle" font-family="Inter Tight, -apple-system, sans-serif" font-size="62" font-weight="700" fill="#F7F3EC">P</text>
+  <circle cx="76" cy="26" r="8" fill="#D9604A"/>
+</svg>
